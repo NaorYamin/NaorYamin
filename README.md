@@ -22,11 +22,11 @@ I am a Certified Cloud Architect specializing in the Microsoft Azure ecosystem. 
 ## Recent Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Proxmox Cloud Init Image](https://www.naor-yamin.com/articles/proxmox/proxmox-cloud-init-image/)
 - [Haproxy Keepalived Quickstart](https://www.naor-yamin.com/articles/linux/haproxy-keepalived-quickstart/)
 - [Rustdesk Setup Self Hosted Server](https://www.naor-yamin.com/articles/linux/rustdesk-setup-self-hosted-server/)
 - [Focus](https://www.naor-yamin.com/articles/focus/)
 - [GPG Key](https://www.naor-yamin.com/articles/security/gpg-key/)
-- [Pass the Standard Unix Password Manager](https://www.naor-yamin.com/articles/linux/pass-the-standard-unix-password-manager/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
